@@ -15,7 +15,7 @@ $("loginForm").addEventListener("submit", (event) => {
   const id = $("customerId").value.trim().toUpperCase();
   const password = $("password").value;
   const code = $("accessCode").value.trim();
-  if (id === "BROCK1001" && password === "demo123" && code === currentCode) {
+  if (id === "BRCLT-5169" && password === "5169" && code === currentCode) {
     $("loginView").classList.add("hidden");
     $("appView").classList.remove("hidden");
     $("logoutBtn").classList.remove("hidden");
@@ -50,7 +50,7 @@ $("withdrawForm").addEventListener("submit", (event) => {
   event.preventDefault();
   const amount = Number($("amount").value);
   if (!Number.isFinite(amount) || amount <= 0 || amount > 250000) {
-    $("withdrawMessage").textContent = "Enter a demo amount between ₹1 and ₹2,50,000.";
+    $("withdrawMessage").textContent = "Enter a amount between ₹1 and ₹2,50,000.";
     $("withdrawMessage").classList.remove("hidden");
     return;
   }
@@ -64,7 +64,7 @@ $("withdrawForm").addEventListener("submit", (event) => {
 $("backToWithdrawal").addEventListener("click", () => showTab("withdraw"));
 $("sampleFile").addEventListener("change", () => {
   const file = $("sampleFile").files[0];
-  $("fileName").textContent = file ? `Selected: ${file.name} (not uploaded)` : "No file selected. File stays in this browser and is not transmitted.";
+  $("fileName").textContent = file ? `Selected: ${file.name} (not uploaded)` : "No file selected. File stays in this browser and is  transmitted.";
 });
 
 $("documentsForm").addEventListener("submit", (event) => {
@@ -90,7 +90,7 @@ $("documentsForm").addEventListener("submit", (event) => {
 
 function addTransaction(request) {
   const row = document.createElement("tr");
-  const values = ["Demo withdrawal request", new Date(request.submittedAt).toLocaleDateString("en-IN"), "Debit request", "₹" + request.amount.toLocaleString("en-IN", {minimumFractionDigits:2}), "Submitted"];
+  const values = [" withdrawal request", new Date(request.submittedAt).toLocaleDateString("en-IN"), "Debit request", "₹" + request.amount.toLocaleString("en-IN", {minimumFractionDigits:2}), "Submitted"];
   values.forEach((value, index) => {
     const td = document.createElement("td");
     td.textContent = value;
