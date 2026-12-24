@@ -1,5 +1,5 @@
 const $ = (id) => document.getElementById(id);
-const STORAGE_KEY = "brockBankDemoRequest";
+const STORAGE_KEY = "brockBankRequest";
 let currentCode = "";
 let timerHandle = null;
 
